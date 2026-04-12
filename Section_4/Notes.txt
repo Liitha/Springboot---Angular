@@ -1,0 +1,20 @@
+1. In loops.ts file
+
+    // Stricter Typechecking Options
+    //"noUncheckedIndexedAccess": true,
+    //The culprit is "noUncheckedIndexedAccess": true in your tsconfig.
+     //This setting makes TypeScript treat every array index access as T | undefined
+
+let reviews: number[] =[1,2,3];
+let total: number = 0;
+
+for(let i=0; i<reviews.length; i++){
+    const value = reviews[i];
+    if(value !== undefined){ // this ia a must when you define array and use "noUncheckedIndexedAccess": true,
+    }
+
+    ------
+    2. when to use constructor in TypeScript
+
+Exactly right. Since firstName and lastName don't have default values, TypeScript requires them to be initialized somewhere — 
+and the constructor is where you do that. Otherwise TypeScript will complain that the properties have no initializer and aren't definitely assigned.

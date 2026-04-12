@@ -1,4 +1,4 @@
-export class shape{
+export abstract class shape{
 
 
     constructor(private _x: number, private _y: number){
@@ -24,5 +24,12 @@ export class shape{
         return `x=${this._x}, y=${this._y}`;
     }
 
+    abstract calculateArea(): string;
+
+    
 
 }
+
+// function calculateArea() {
+//     throw new Error("Function not implemented.");
+// }

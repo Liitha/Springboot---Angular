@@ -1,10 +1,20 @@
 class Customer{
     private firstName: String;
     private lastName: String
+    private count: Number;
 
-    constructor(firstName: String, lastName: String) {
+    constructor(firstName: String, lastName: String, count: Number) {
         this.firstName = firstName;
         this.lastName = lastName;
+        this.count = count;
+    }
+
+    public setcount(count: Number):void{
+        this.count=count;
+    }
+
+    public getcount(): Number{
+        return this.count;
     }
 
     public setfirstName(firstName: String): void{
